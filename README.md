@@ -133,4 +133,4 @@ scripts/lint.mjs           # 自建 lint 入口
 开发者：梦非常浪漫  
 邮箱：12031050@qq.com
 
-> 本项目未指定开源许可证，如需开源请自行选择合适的 License。
+> 本项目采用 MIT 开源许可证，详见 [LICENSE](LICENSE) 文件。
