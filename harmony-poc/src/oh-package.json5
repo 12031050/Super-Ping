@@ -1,0 +1,18 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "harmony capability poc",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "libneighborprobe.so": "file:./src/main/cpp/types/libneighborprobe"
+  }
+}
+
+// 说明：
+// 1. 这份对应 entry/oh-package.json5，把 dependencies 里的 libneighborprobe.so 合入
+// 2. 需要在 entry/src/main/cpp/types/libneighborprobe/ 下建 oh-package.json5：
+//    { "name": "libneighborprobe.so", "types": "./index.d.ets" }
+// 3. 并把同目录的 index.d.ets 用本目录的 libneighborprobe.d.ets 内容
+// 4. DevEco 新建 Native C++ 模板时会自动生成这套结构，若已生成只需改名字

@@ -1,0 +1,30 @@
+{
+  "module": {
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET",
+        "reason": "$string:internet_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.GET_NETWORK_INFO",
+        "reason": "$string:network_reason",
+        "usedScene": {
+          "abilities": ["EntryAbility"],
+          "when": "inuse"
+        }
+      }
+    ]
+  }
+}
+
+// 说明：
+// 1. 把上面 requestPermissions 数组合并到 entry/src/main/module.json5 的 module 节点里
+// 2. reason 需要在 entry/src/main/resources/base/element/string.json 里加两条：
+//    { "name": "internet_reason", "value": "用于局域网 Ping 探测" }
+//    { "name": "network_reason",  "value": "用于获取当前网络信息" }
+// 3. 这两条是 normal 级权限，不需要用户弹窗、不需要 AGC 申请
+// 4. 本 PoC 不申请 GET_WIFI_PEERS_MAC（受限权限，审核难通过），先看底层能不能直读
